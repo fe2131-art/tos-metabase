@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Metabase TOS 7 Docker application.
+# File name MUST be: metabase.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase 是一款为 TerraMaster NAS 打造的开源商业智能工具。连接您的数据库，在 Web 界面中创建图表与仪表板。基于 Metabase 官方 Docker 镜像打包（AGPL-3.0，开源版）。首次运行时，请在设置向导中创建管理员账号。没有默认密码。企业版功能不包含在此开源版中，使用需要 Metabase 商业许可。所有数据均保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。 请尽快完成设置，在此之前请将应用保留在本地网络中，以免他人创建管理员账号。"
+
+[zh-hk]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase 是一款為 TerraMaster NAS 打造的開源商業智能工具。連接您的資料庫，在網頁介面中建立圖表與儀表板。基於 Metabase 官方 Docker 映像打包（AGPL-3.0，開源版）。首次運行時，請在設定精靈中建立管理員帳號。沒有預設密碼。企業版功能不包含在此開源版中，使用需要 Metabase 商業授權。所有資料均儲存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。 請盡快完成設定，在此之前請將應用程式保留在本地網絡中，以免他人建立管理員帳號。"
+
+[en-us]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[ko-kr]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase는 TerraMaster NAS를 위한 오픈소스 비즈니스 인텔리전스 도구입니다. 데이터베이스를 연결하고 웹 UI에서 차트와 대시보드를 만드세요. 공식 Metabase Docker 이미지(AGPL-3.0, 오픈소스 에디션)를 기반으로 패키징되었습니다. 첫 실행 시 설정 마법사에서 관리자 계정을 만드세요. 기본 비밀번호는 없습니다. 엔터프라이즈 기능은 이 오픈소스 에디션에 포함되지 않으며 사용하려면 Metabase 상용 라이선스가 필요합니다. 모든 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요. 설정을 신속히 완료하고 그때까지는 앱을 로컬 네트워크에만 두어 다른 사람이 관리자 계정을 만들지 못하게 하세요."
+
+[ja-jp]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase は TerraMaster NAS 向けのオープンソースのビジネスインテリジェンスツールです。データベースに接続し、Web UI からチャートやダッシュボードを作成できます。公式 Metabase Docker イメージ（AGPL-3.0、オープンソース版）を基にパッケージ化しました。初回起動時はセットアップウィザードで管理者アカウントを作成してください。既定のパスワードはありません。エンタープライズ機能はこのオープンソース版には含まれず、利用には Metabase の商用ライセンスが必要です。すべてのデータは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。セットアップは速やかに完了させ、それまではアプリをローカルネットワーク内に留め、他人が管理者アカウントを作成できないようにしてください。"
+
+[de-de]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase ist ein Open-Source-Tool für Business Intelligence für Ihr TerraMaster NAS. Verbinden Sie Ihre Datenbanken und erstellen Sie Diagramme und Dashboards über die Weboberfläche. Paketiert aus dem offiziellen Metabase-Docker-Image (AGPL-3.0, Open-Source-Edition). Legen Sie beim ersten Start Ihr Administratorkonto im Einrichtungsassistenten an. Es gibt kein Standardpasswort. Enterprise-Funktionen sind in dieser Open-Source-Edition nicht enthalten und erfordern eine kommerzielle Metabase-Lizenz. Alle Daten liegen im TOS-Datenordner, sichern Sie ihn also mit den übrigen NAS-Daten. Schließen Sie die Einrichtung zügig ab und lassen Sie die App bis dahin nur im lokalen Netzwerk erreichbar, damit niemand sonst das Administratorkonto anlegen kann."
+
+[fr-fr]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase est un outil open source de business intelligence pour votre NAS TerraMaster. Connectez vos bases de données et créez des graphiques et des tableaux de bord depuis l'interface web. Package créé à partir de l'image Docker officielle Metabase (AGPL-3.0, édition open source). Lors du premier lancement, créez votre compte administrateur dans l'assistant de configuration. Il n'y a pas de mot de passe par défaut. Les fonctionnalités Enterprise ne sont pas incluses dans cette édition open source et nécessitent une licence commerciale Metabase. Toutes les données sont stockées dans le dossier de données TOS, sauvegardez-le donc avec le reste des données de votre NAS. Terminez la configuration rapidement et gardez l'application sur votre réseau local jusque-là, pour que personne d'autre ne puisse créer le compte administrateur."
+
+[it-it]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase è uno strumento open source di business intelligence per il tuo NAS TerraMaster. Collega i tuoi database e crea grafici e dashboard dall'interfaccia web. Pacchetto basato sull'immagine Docker ufficiale di Metabase (AGPL-3.0, edizione open source). Al primo avvio, crea il tuo account amministratore nella procedura guidata di configurazione. Non esiste una password predefinita. Le funzionalità Enterprise non sono incluse in questa edizione open source e richiedono una licenza commerciale Metabase. Tutti i dati sono archiviati nella cartella dati TOS, quindi esegui il backup insieme al resto dei dati del NAS. Completa subito la configurazione e tieni l'app solo nella rete locale fino ad allora, così nessun altro potrà creare l'account amministratore."
+
+[es-es]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase es una herramienta de inteligencia empresarial de código abierto para tu NAS TerraMaster. Conecta tus bases de datos y crea gráficos y paneles desde la interfaz web. Empaquetado desde la imagen Docker oficial de Metabase (AGPL-3.0, edición de código abierto). En el primer inicio, crea tu cuenta de administrador en el asistente de configuración. No hay contraseña predeterminada. Las funciones Enterprise no están incluidas en esta edición de código abierto y requieren una licencia comercial de Metabase. Todos los datos se almacenan en la carpeta de datos de TOS, así que haz una copia de seguridad junto con el resto de los datos del NAS. Completa la configuración cuanto antes y mantén la app solo en tu red local hasta entonces, para que nadie más pueda crear la cuenta de administrador."
+
+[hu-hu]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "A Metabase egy nyílt forráskódú üzleti intelligencia eszköz TerraMaster NAS eszközökhöz. Csatlakoztassa adatbázisait, és készítsen diagramokat és irányítópultokat a webes felületről. A hivatalos Metabase Docker-kép (AGPL-3.0, nyílt forráskódú kiadás) alapján csomagolva. Első indításkor hozza létre rendszergazdai fiókját a beállító varázslóban. Nincs alapértelmezett jelszó. A vállalati funkciók nem részei ennek a nyílt forráskódú kiadásnak, használatukhoz Metabase kereskedelmi licenc szükséges. Minden adat a TOS adatmappában tárolódik, ezért a NAS többi adatával együtt készítsen róla biztonsági másolatot. A beállítást végezze el mielőbb, és addig csak a helyi hálózaton tartsa elérhetően az alkalmazást, hogy más ne hozhassa létre a rendszergazdai fiókot."
+
+[pl-pl]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase to narzędzie business intelligence o otwartym kodzie źródłowym dla Twojego NAS TerraMaster. Połącz swoje bazy danych i twórz wykresy oraz pulpity z interfejsu internetowego. Spakowano na podstawie oficjalnego obrazu Docker Metabase (AGPL-3.0, edycja open source). Przy pierwszym uruchomieniu utwórz konto administratora w kreatorze konfiguracji. Nie ma domyślnego hasła. Funkcje Enterprise nie są zawarte w tej edycji open source i wymagają komercyjnej licencji Metabase. Wszystkie dane są przechowywane w folderze danych TOS, więc wykonaj jego kopię zapasową wraz z resztą danych NAS. Dokończ konfigurację jak najszybciej i do tego czasu trzymaj aplikację tylko w sieci lokalnej, aby nikt inny nie mógł utworzyć konta administratora."
+
+[tr-tr]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase, TerraMaster NAS'ınız için açık kaynaklı bir iş zekâsı aracıdır. Veritabanlarınızı bağlayın ve web arayüzünden grafikler ve panolar oluşturun. Resmi Metabase Docker görüntüsünden (AGPL-3.0, açık kaynak sürümü) paketlenmiştir. İlk çalıştırmada kurulum sihirbazında yönetici hesabınızı oluşturun. Varsayılan parola yoktur. Kurumsal özellikler bu açık kaynak sürümünde yer almaz ve kullanımı için Metabase ticari lisansı gerekir. Tüm veriler TOS veri klasöründe saklanır, bu yüzden NAS'taki diğer verilerle birlikte yedekleyin. Kurulumu bir an önce tamamlayın ve o zamana kadar uygulamayı yalnızca yerel ağınızda tutun, böylece başka kimse yönetici hesabı oluşturamaz."
+
+[ru-ru]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase — это инструмент бизнес-аналитики с открытым исходным кодом для вашего NAS TerraMaster. Подключайте свои базы данных и создавайте диаграммы и панели мониторинга через веб-интерфейс. Пакет собран из официального Docker-образа Metabase (AGPL-3.0, редакция с открытым исходным кодом). При первом запуске создайте учётную запись администратора в мастере настройки. Пароля по умолчанию нет. Корпоративные функции не входят в эту редакцию с открытым исходным кодом, для их использования нужна коммерческая лицензия Metabase. Все данные хранятся в папке данных TOS, поэтому делайте её резервную копию вместе с остальными данными NAS. Завершите настройку как можно скорее и до этого держите приложение только в локальной сети, чтобы никто другой не смог создать учётную запись администратора."
+
+[pt-pt]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "O Metabase é uma ferramenta de business intelligence de código aberto para o seu NAS TerraMaster. Ligue as suas bases de dados e crie gráficos e painéis a partir da interface web. Empacotado a partir da imagem Docker oficial do Metabase (AGPL-3.0, edição de código aberto). Na primeira execução, crie a sua conta de administrador no assistente de configuração. Não há palavra-passe predefinida. As funcionalidades Enterprise não estão incluídas nesta edição de código aberto e requerem uma licença comercial Metabase. Todos os dados são armazenados na pasta de dados do TOS, por isso faça uma cópia de segurança juntamente com o resto dos dados do NAS. Conclua a configuração rapidamente e mantenha a aplicação apenas na rede local até lá, para que mais ninguém possa criar a conta de administrador."
+
+[cs-cz]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[da-dk]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[nl-nl]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[nb-no]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[sv-se]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[el-gr]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[ro-ro]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[th-th]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[vi-vn]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[id-id]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[ar-sa]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
+
+[he-il]
+name = "Metabase"
+auth = "__PUBLISHER__"
+descript = "Metabase is an open-source business intelligence tool for your TerraMaster NAS. Connect your databases and build charts and dashboards from the web UI. Packaged from the official Metabase Docker image (AGPL-3.0, open source edition). On first run, create your administrator account in the setup wizard. There is no default password. Enterprise features are not included in this open source edition and need a Metabase commercial license. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. Complete the setup promptly and keep the app on your local network until then, so no one else can create the admin account."
