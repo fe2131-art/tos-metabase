@@ -4,21 +4,23 @@ services:
   __APP_ID__:
     image: metabase/metabase:v0.65.8
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # All server state lives under /metabase.db (MB_DB_FILE in
+    # the entrypoint defaults to /metabase.db, and the
+    # entrypoint stores the H2 database files as
+    # /metabase.db/metabase.db.*). The entrypoint
+    # (/app/run_metabase.sh at the v0.65.8 tag) creates the
+    # directory on first start when it is not already one, so
+    # only this path is mounted. An empty data folder is safe:
+    # the server creates its embedded H2 database on first
+    # start. Back this folder up with the rest of the NAS
+    # data. (MB_DB_FILE is deliberately not set: the image
+    # default already points at the mounted path. The
+    # optional /plugins directory in the image is for
+    # user-installed drivers and is deliberately not mounted.)
     volumes:
-      # All server state lives under /metabase.db (MB_DB_FILE in
-      # the entrypoint defaults to /metabase.db, and the
-      # entrypoint stores the H2 database files as
-      # /metabase.db/metabase.db.*). The entrypoint
-      # (/app/run_metabase.sh at the v0.65.8 tag) creates the
-      # directory on first start when it is not already one, so
-      # only this path is mounted. An empty data folder is safe:
-      # the server creates its embedded H2 database on first
-      # start. Back this folder up with the rest of the NAS
-      # data. (MB_DB_FILE is deliberately not set: the image
-      # default already points at the mounted path. The
-      # optional /plugins directory in the image is for
-      # user-installed drivers and is deliberately not mounted.)
       - /Volume1/DockerAppData/__APP_ID__/data:/metabase.db
     # Web UI only (port 3000 inside the container). The image
     # exposes no other port (single-port policy, same as the
@@ -27,7 +29,7 @@ services:
       - "18120:3000"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image declares no User, and the
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User, and the
     # entrypoint (/app/run_metabase.sh) is designed to start as
     # root: it creates a metabase user and group (uid/gid 2000
     # by default) and drops privileges with su before starting
